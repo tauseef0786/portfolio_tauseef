@@ -74,7 +74,7 @@ const Achievements = () => {
           ))}
         </div>
         
-        {/* Additional Achievements Stats */}
+        {/* Additional Achievements Stats added */}
         <div className="mt-16">
           <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-8 shadow-md dark:shadow-black/50 transition-colors duration-300">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">

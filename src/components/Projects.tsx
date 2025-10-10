@@ -90,6 +90,7 @@ const Projects = () => {
                       rel="noopener noreferrer"
                       className="flex items-center text-indigo-600 dark:text-indigo-400 hover:text-indigo-800 dark:hover:text-indigo-300 transition-colors"
                     >
+                      {/* live demo link  */}
                       <ExternalLink size={16} className="mr-1" />
                       Live Demo
                     </a>
